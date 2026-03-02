@@ -52,6 +52,7 @@ tools:
 
 - [ ] Renders canonical body to `AGENTS.md`
 - [ ] Includes `laup:generated` comment header
+- [ ] Import detection supports `AGENTS.md` as `codex` format in `packages/core/src/import.ts`
 - [ ] Passes all tests
 
 ---
